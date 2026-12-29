@@ -18,5 +18,5 @@ Tablero en Power BI sobre 229.471 registros de ventas entre 2020 y 2024. Muestra
 
 ## Contacto
 
-- LinkedIn: [Luca Ciotta](https://www.linkedin.com/in/luca-ciotta-03042b366)
+- LinkedIn: [Luca Ciotta](https://www.linkedin.com/in/luca-ciotta-218556459)
 - Email: [lucagciotta@gmail.com](mailto:lucagciotta@gmail.com)
