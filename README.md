@@ -1,6 +1,6 @@
 # Hola, soy Luca Gabriel Ciotta
 
-Me dedico al análisis de datos. Trabajo con SQL, Power BI y Excel para convertir datos en respuestas claras para el negocio.
+Me formé en Data Analytics en Coderhouse y empiezo la carrera de Ciencia de Datos en la Universidad Siglo 21. Trabajo con SQL, Power BI y Excel para convertir datos en respuestas claras para el negocio.
 
 ## Proyectos
 
